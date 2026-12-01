@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: employee-export-api
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/employee_db}
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    defer-datasource-initialization: true
+  sql:
+    init:
+      mode: always
+      data-locations: classpath:initializer.sql
+
+app:
+  auth:
+    username: ${APP_USERNAME:admin}
+    # AppUserDetailsService BCrypt-encodes this value before authentication.
+    password: ${APP_PASSWORD:password}
+  jwt:
+    secret: ${JWT_SECRET:local-development-secret-change-this-32-bytes-minimum}

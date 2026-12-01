@@ -1,0 +1,26 @@
+# Maven build and local caches
+/target/
+/.maven-wrapper-home/
+/.m2/
+*.class
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.properties
+
+# IDE and operating system files
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs and generated exports
+*.log
+/employees.xlsx
+/exports/
